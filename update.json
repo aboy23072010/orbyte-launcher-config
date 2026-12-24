@@ -3,5 +3,10 @@
   "game_version": "17.0",
   "full_list_url": "https://raw.githubusercontent.com/aboy23072010/orbyte-launcher-config/main/data_lists/full_list.json",
   "lite_list_url": "https://raw.githubusercontent.com/aboy23072010/orbyte-launcher-config/main/data_lists/lite_list.json",
-  "samp_list_url": "https://raw.githubusercontent.com/aboy23072010/orbyte-launcher-config/main/data_lists/samp_list.json"
+  "samp_list_url": "https://raw.githubusercontent.com/aboy23072010/orbyte-launcher-config/main/data_lists/samp_list.json",
+  "latest_version_code": 0,
+  "apk_url": "",
+  "apk_url_32": "",
+  "changelog": "",
+  "force_update": false
 }
