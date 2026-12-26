@@ -4,9 +4,9 @@
   "full_list_url": "https://raw.githubusercontent.com/aboy23072010/orbyte-launcher-config/main/data_lists/full_list.json",
   "lite_list_url": "https://raw.githubusercontent.com/aboy23072010/orbyte-launcher-config/main/data_lists/lite_list.json",
   "samp_list_url": "https://raw.githubusercontent.com/aboy23072010/orbyte-launcher-config/main/data_lists/samp_list.json",
-  "latest_version_code": 1839,
-  "apk_url": "https://github.com/aboy23072010/orbyte-launcher-config/releases/download/v1839/orbyte_launcher.apk",
-  "apk_url_32": "https://github.com/aboy23072010/orbyte-launcher-config/releases/download/v1839/orbyte_launcher_32bit.apk",
-  "changelog": "",
+  "latest_version_code": 1843,
+  "apk_url": "https://github.com/aboy23072010/orbyte-launcher-config/releases/download/v1843/orbyte_launcher.apk",
+  "apk_url_32": "https://github.com/aboy23072010/orbyte-launcher-config/releases/download/v1843/orbyte_launcher_32bit.apk",
+  "changelog": "Add: loading video, new /orbyte menu, PC mode controls, \"2\" vehicle lock key, MonetLoader (32-bit) | Fixes: 64-bit startup crash, BASS crash, object freeze, textures, dialog click punching, ESC flicker, bike pose, lost damage | Improvements: PC-style dialogs, mouse scroll, smoother PC camera, updated BASS",
   "force_update": false
 }
