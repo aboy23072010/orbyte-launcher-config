@@ -4,9 +4,9 @@
   "full_list_url": "https://raw.githubusercontent.com/aboy23072010/orbyte-launcher-config/main/data_lists/full_list.json",
   "lite_list_url": "https://raw.githubusercontent.com/aboy23072010/orbyte-launcher-config/main/data_lists/lite_list.json",
   "samp_list_url": "https://raw.githubusercontent.com/aboy23072010/orbyte-launcher-config/main/data_lists/samp_list.json",
-  "latest_version_code": 1836,
-  "apk_url": "https://github.com/aboy23072010/orbyte-launcher-config/releases/download/v1836/orbyte_launcher.apk",
-  "apk_url_32": "https://github.com/aboy23072010/orbyte-launcher-config/releases/download/v1836/orbyte_launcher_32bit.apk",
+  "latest_version_code": 1839,
+  "apk_url": "https://github.com/aboy23072010/orbyte-launcher-config/releases/download/v1839/orbyte_launcher.apk",
+  "apk_url_32": "https://github.com/aboy23072010/orbyte-launcher-config/releases/download/v1839/orbyte_launcher_32bit.apk",
   "changelog": "",
   "force_update": false
 }
